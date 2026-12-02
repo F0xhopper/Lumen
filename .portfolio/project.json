@@ -1,7 +1,7 @@
 {
   "title": "lumen",
   "year": "2026",
-  "order": 40,
+  "order": 50,
   "summary": "a study companion for the summa theologica: full text in english and latin, semantic search, notes, and an agent that reasons over the corpus alongside you and cites what it read.",
   "outcome": "live: all 2,669 articles of the summa, searchable end to end",
   "stack": ["typescript", "next.js", "python", "fastapi", "pinecone", "openai"],
